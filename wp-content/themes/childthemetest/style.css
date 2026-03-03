@@ -1,0 +1,12 @@
+/*
+Theme Name:     childthemetest
+Description:    
+Author:         kadonpatel
+Template:       twentytwentytwo
+
+(optional values you can add: Theme URI, Author URI, Version, License, License URI, Tags, Text Domain)
+*/
+wp-block-post-title has-var-wp-custom-typography-font-size-huge-clamp-2-25-rem-4-vw-2-75-rem-font-size{
+    color:blue;
+}
+ 
