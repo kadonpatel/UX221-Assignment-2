@@ -8,10 +8,11 @@ Template:       generic
 */
 
 background{
-	color:#000c30:
+	color:rgb(1, 45, 177);
 }
 p{
 	color:white;
+	width:70%;
 }
 
 h{
